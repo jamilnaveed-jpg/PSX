@@ -7,9 +7,9 @@ name: PSX Daily Scanner (Web)
 # ══════════════════════════════════════════════════════════════════
 
 on:
-  schedule:
+  # schedule:
     # 3:35 PM PKT = 10:35 UTC, Mon–Fri
-    - cron: '35 10 * * 1-5'
+    # - cron: '35 10 * * 1-5'
 
   # Manual trigger — useful for backfilling missed days
   workflow_dispatch:
