@@ -13,7 +13,7 @@ Outputs:
 GitHub Actions triggers this at 12:30 UTC Mon–Fri automatically.
 Run manually:  python psx_sector_monitor.py [--date YYYY-MM-DD] [--demo]
 """
-
+"""
 import requests, json, os, sys, time, argparse
 from datetime import date, datetime, timedelta
 
@@ -505,3 +505,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+    """
