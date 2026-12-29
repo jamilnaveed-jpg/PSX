@@ -4,7 +4,7 @@ on:
   schedule:
     # PSX closes at 3:30 PM PKT = 10:30 AM UTC
     # Run at 10:35 AM UTC Monday–Friday
-    - cron: '35 10 * * 1-5'
+#    - cron: '35 10 * * 1-5'
 
   # Allow manual trigger from GitHub UI for testing
   workflow_dispatch:
