@@ -1,11 +1,11 @@
 name: PSX Trend Scanner
 
 on:
-  schedule:
+ # schedule:
     # 3:40 PM PKT = 10:40 AM UTC, Mon–Fri
     # Runs 5 minutes after the daily scanner to avoid overlap
-    - cron: '40 10 * * 1-5'
-  workflow_dispatch:   # manual trigger for testing
+#    - cron: '40 10 * * 1-5'
+#  workflow_dispatch:   # manual trigger for testing
 
 jobs:
   scan:
