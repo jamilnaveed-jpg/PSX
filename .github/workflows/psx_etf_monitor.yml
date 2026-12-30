@@ -1,10 +1,10 @@
 name: PSX ETF Monitor
 
 on:
-  schedule:
+#  schedule:
     # 5:30 PM PKT = 12:30 UTC  (2 hours after 3:30 PM PSX close), Mon–Fri
     - cron: '30 12 * * 1-5'
-  workflow_dispatch:
+#  workflow_dispatch:
 
 jobs:
   scrape:

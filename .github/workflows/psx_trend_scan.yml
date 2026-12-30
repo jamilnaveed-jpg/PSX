@@ -1,10 +1,10 @@
 name: PSX Trend Scanner (Web)
 
 on:
-  schedule:
+#  schedule:
     # 3:40 PM PKT = 10:40 AM UTC, Mon–Fri
-    - cron: '40 10 * * 1-5'
-  workflow_dispatch:
+#    - cron: '40 10 * * 1-5'
+#  workflow_dispatch:
 
 jobs:
   scan:

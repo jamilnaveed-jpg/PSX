@@ -6,10 +6,10 @@ name: PSX Market Monitor Update
 # ══════════════════════════════════════════════════════════════════
 
 on:
-  schedule:
+#  schedule:
     # 5:00 PM PKT = 12:00 UTC, Mon–Fri
     - cron: '0 12 * * 1-5'
-  workflow_dispatch:   # manual trigger
+#  workflow_dispatch:   # manual trigger
 
 jobs:
   update:

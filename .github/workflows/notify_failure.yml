@@ -1,3 +1,4 @@
+"""
 name: PSX Failure Alert
 
 # ══════════════════════════════════════════════════════════════════
@@ -25,21 +26,21 @@ jobs:
     runs-on: ubuntu-latest
 
     # Only proceed if the watched workflow actually failed
-    if: ${{ github.event.workflow_run.conclusion == 'failure' }}
+ #   if: ${{ github.event.workflow_run.conclusion == 'failure' }}
 
-    steps:
-      - name: Send failure alert email
-        uses: dawidd6/action-send-mail@v3
-        with:
-          server_address: smtp.gmail.com
-          server_port: 465
-          secure: true
-          username: ${{ secrets.ALERT_EMAIL_FROM }}
-          password: ${{ secrets.ALERT_EMAIL_PASSWORD }}
+ #   steps:
+ #     - name: Send failure alert email
+ #       uses: dawidd6/action-send-mail@v3
+ #       with:
+ #         server_address: smtp.gmail.com
+ #         server_port: 465
+ #         secure: true
+ #         username: ${{ secrets.ALERT_EMAIL_FROM }}
+ #         password: ${{ secrets.ALERT_EMAIL_PASSWORD }}
 
-          to:      ${{ secrets.ALERT_EMAIL_TO }}
-          from:    PSX Monitor Alert <${{ secrets.ALERT_EMAIL_FROM }}>
-          subject: "❌ PSX Action Failed: ${{ github.event.workflow_run.name }}"
+  #        to:      ${{ secrets.ALERT_EMAIL_TO }}
+ #         from:    PSX Monitor Alert <${{ secrets.ALERT_EMAIL_FROM }}>
+  #        subject: "❌ PSX Action Failed: ${{ github.event.workflow_run.name }}"
 
           # Plain-text body — clear, actionable, no extra setup needed
           body: |
@@ -59,3 +60,5 @@ jobs:
 
             ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
             PSX Monitor · github.com/jamilnaveed-jpg/PSX
+            """
+            
